@@ -1,7 +1,7 @@
 [project]
 name = "web-info-extractor"
 version = "0.1.0"
-description = "Add your description here"
+description = "A simple tool for extracting a web page title and unique absolute links."
 readme = "README.md"
 authors = [
     { name = "Promising-Green", email = "1528978293@qq.com" }
@@ -21,6 +21,14 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "pre-commit>=4.7.0",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
 ]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
