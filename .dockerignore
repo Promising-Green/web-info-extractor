@@ -1,0 +1,17 @@
+# 虚拟环境与 Git 元数据
+.venv/
+.git/
+.gitignore
+
+# 缓存、覆盖率与构建产物
+.pytest_cache/
+.ruff_cache/
+.coverage
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# 与容器测试无关的目录
+.github/
